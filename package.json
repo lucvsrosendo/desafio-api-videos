@@ -1,0 +1,26 @@
+{
+  "name": "occult-video-api",
+  "version": "1.0.0",
+  "description": "Web API RESTful nativa com Node.js e TypeScript para catálogo de vídeos esotéricos.",
+  "main": "dist/server.js",
+  "scripts": {
+    "start:dev": "tsx watch src/server.ts",
+    "build": "tsup src/server.ts --format cjs --target node18 --out-dir dist --clean",
+    "start": "node dist/server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "typescript",
+    "http",
+    "rest",
+    "ocultismo"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
